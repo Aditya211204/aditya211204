@@ -1,5 +1,9 @@
 # 💫 About Me:
--🔭 I’m currently working on an AI Based Silent Confusion Detection System that uses emotion recognition, behavioral tracking, and video interaction analysis to detect implicit learner confusion in real time 🎓<br>-💡 I’m building a multimodal intelligent learning assistant that triggers adaptive interventions when confusion exceeds a defined threshold 🤖<br>-🛠 I’m developing a weighted fusion engine that combines emotion, behavior, and video signals into a single stabilized confusion score ⚙️<br>-📊 I’m researching multimodal data fusion techniques and the correlation between facial emotions and cognitive overload in online learning 📈<br>-🧠 I’m experimenting with different weight configurations and temporal smoothing methods to improve real time confusion detection accuracy 🧠✨<br>
+- 🎓 B.Tech Computer Science Graduate passionate about AI/ML & intelligent systems
+- 💡 Built an AI-Based Silent Confusion Detection System using emotion recognition, behavioral tracking, and video interaction analysis 🤖
+- 🛠 Developed a weighted fusion engine combining multimodal signals into a stabilized real-time confusion score ⚙️
+- 📊 Researched multimodal data fusion techniques and cognitive overload correlation in online learning 📈
+- 🧠 Focused on software engineering, computer vision, and building adaptive learning tools 🧠✨<br>
 
 
 ## 🌐 Socials:
