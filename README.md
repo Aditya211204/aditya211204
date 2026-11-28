@@ -9,7 +9,7 @@
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/aditya211204) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adityajalali007@gmail.com) 
 
-## <a href="https://github.com/Aditya211204"><img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25"></a> Tech Arsenal
+## <a href="https://github.com/Aditya211204"><img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25"></a> Tech Stack
 
 <div align="center">
 
@@ -46,7 +46,7 @@
 
 <br/>
 
-## <a href="https://github.com/Aditya211204"><img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="25"></a> Featured Projects
+## <a href="https://github.com/Aditya211204"><img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="25"></a> Things I've Built
 
 <table align="center">
 <tr>
