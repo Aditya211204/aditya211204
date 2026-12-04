@@ -1,9 +1,11 @@
 # 💫 About Me:
-- 🎓 B.Tech Computer Science Graduate passionate about AI/ML & intelligent systems
-- 💡 Built an AI-Based Silent Confusion Detection System using emotion recognition, behavioral tracking, and video interaction analysis 🤖
-- 🛠 Developed a weighted fusion engine combining multimodal signals into a stabilized real-time confusion score ⚙️
-- 📊 Researched multimodal data fusion techniques and cognitive overload correlation in online learning 📈
-- 🧠 Focused on software engineering, computer vision, and building adaptive learning tools 🧠✨<br>
+
+- 🎓 B.Tech Computer Science Engineering graduate.
+- ☕ Skilled in Core Java, OOP, Collections, Generics, and Stream API.
+- 🧩 Strengthening my Data Structures and Algorithms through LeetCode.
+- 🗄️ Familiar with SQL, MySQL, Git, and GitHub.
+- 💻 Interested in Java development, backend engineering, and software development.
+- 🚀 Currently focused on improving my coding skills and building practical Java applications.<br>
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTR6TTE4LjUgMTguNXYtNS4zYTMuMjYgMy4yNiAwIDAgMC0zLjI2LTMuMjZjLS44NSAwLTEuODQuNTItMi4yOCAxLjN2LTEuMTFoLTIuNzl2OC4zN2gyLjc5di00LjkzYzAtLjc3LjYyLTEuNCAxLjM5LTEuNGExLjQgMS40IDAgMCAxIDEuNCAxLjR2NC45M2gyLjc1ek02LjQ2IDEwLjloMi43OXY4LjM3SDYuNDZ2LTguMzd6TTcuODYgOS40MmExLjYzIDEuNjMgMCAxIDAgMC0zLjI2IDEuNjMgMS42MyAwIDAgMCAwIDMuMjZ6Ii8%2BPC9zdmc%2B)](https://www.linkedin.com/in/aditya-jalali/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/aditya211204) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adityajalali007@gmail.com)
